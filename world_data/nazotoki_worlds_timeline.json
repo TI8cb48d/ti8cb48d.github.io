@@ -6,6 +6,39 @@
 			"Category": "2026/10",
 			"Worlds": [
 				{
+					"ID": "wrld_53ccfbea-b028-4906-85f6-622679592f72",
+					"Name": "謎解き_符号化謎",
+					"RecommendedCapacity": 16,
+					"Capacity": 20,
+					"Description": "ひらがなを失った入力欄。残された符号で解答せよ。⁄全問題ヒントあり⁄想定プレイ時間˸40～120分 ⁄難易度˸ふつう⁄BGM˸「GHOST_02․LIFE of VIRTUAL」ハサキトオル様（＠27hasaki）",
+					"Platform": {
+						"PC": true,
+						"Android": false
+					}
+				},
+				{
+					"ID": "wrld_fc28a1d2-1159-42a3-9012-37dffddb5891",
+					"Name": "謎解きワールド「Assort」",
+					"RecommendedCapacity": 8,
+					"Capacity": 12,
+					"Description": "［JP Only］5つの部屋、5つの謎解き。それぞれ異なる謎が待ち受ける部屋から脱出しよう！あなたは何分で脱出できる？ プレイ人数：1人（見学可能） 想定プレイ時間：5分～×5部屋 【タイムアタック企画開催中！】記録ボードの写真を ＃VRCNazoAssort をつけてXに投稿、または ＠takespeon_VRC へDMで送信！募集締切：2026年10月29日18˸00。詳細はワールド内の案内をご覧ください。",
+					"Platform": {
+						"PC": true,
+						"Android": true
+					}
+				},
+				{
+					"ID": "wrld_002e3035-9233-47df-86ae-dcd722a4bfa1",
+					"Name": "クイズ×謎解き『A Simple Quiz Tower』",
+					"RecommendedCapacity": 16,
+					"Capacity": 32,
+					"Description": "クイズ・謎解きをしてタワーの最上階を目指そう！【難易度：やさしい -≻ だんだんむずかしく】【ヒント：全部あり】【クリアタイム目安：60分】【ギミック：基本ワールド共通】【＃VRC_ASQT】（数多くのオマージュを含みますのでご注意ください）",
+					"Platform": {
+						"PC": true,
+						"Android": false
+					}
+				},
+				{
 					"ID": "wrld_f39f975f-9a43-4673-90f8-babe576b653a",
 					"Name": "漢字パズルと魔法陣の部屋からの脱出プチ",
 					"RecommendedCapacity": 4,

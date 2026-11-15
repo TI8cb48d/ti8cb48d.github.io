@@ -3,6 +3,78 @@
 	"ShowPrivateWorld": false,
 	"Categorys": [
 		{
+			"Category": "2026/11",
+			"Worlds": [
+				{
+					"ID": "wrld_16e82c05-030b-4851-b6ff-098f9e6ee175",
+					"Name": "YUARIKA PORTAL WORLD【謎解き・パズル】",
+					"RecommendedCapacity": 16,
+					"Capacity": 32,
+					"Description": "ユアリカ制作の謎解き・パズルワールドへつながるポータルワールドです。30以上のワールド＋？？？？を検索できます。2022~2026 This is a portal world that connects to the mystery-solving and puzzle worlds created by Yuarika․ You can search for over 30 worlds․＃VRC_Yuarika",
+					"Platform": {
+						"PC": true,
+						"Android": true
+					}
+				},
+				{
+					"ID": "wrld_186a8d18-9888-4c8a-af97-f4fdf4c1a283",
+					"Name": "脱出ゲーム「Platform Revival」",
+					"RecommendedCapacity": 4,
+					"Capacity": 8,
+					"Description": "再利用されたデスゲームを生き残れ。⁄ 制限時間60分 ⁄ グローバル動作 ⁄ 途中参加不可 ＃VRC_Platform2",
+					"Platform": {
+						"PC": true,
+						"Android": false
+					}
+				},
+				{
+					"ID": "wrld_3028c46a-b6d9-4428-8db2-839a432e21e4",
+					"Name": "謎解きワールド Angel's Loop【JP⁄EN】",
+					"RecommendedCapacity": 16,
+					"Capacity": 32,
+					"Description": "Angel's Loop is an escape game where you unravel the mystery through repeated deaths․ 『Angel's Loop』は、繰り返す死の中で謎を解き明かす謎解き脱出ゲームです。Play Mode：Local ⁄ 動作：ローカル ＃VRC_Angel_Loop",
+					"Platform": {
+						"PC": true,
+						"Android": true
+					}
+				},
+				{
+					"ID": "wrld_f2e4b1b4-809d-4643-8b9a-4b9d1f6cca66",
+					"Name": "謎解きワールド「Untitled Puzzle 7」",
+					"RecommendedCapacity": 4,
+					"Capacity": 4,
+					"Description": "謎解きワールド「Untitled Puzzle 7」。英語で解答入力してください。＃VRC_UntitledPuzzle7",
+					"Platform": {
+						"PC": true,
+						"Android": false
+					}
+				},
+				{
+					"ID": "wrld_ed6b2820-6eaf-4e04-9840-bb794fad0fdc",
+					"Name": "謎解きワールド 彼は誰？",
+					"RecommendedCapacity": 16,
+					"Capacity": 32,
+					"Description": "難易度˸普通 クリア時間˸40min～",
+					"Platform": {
+						"PC": true,
+						"Android": true
+					}
+				},
+				{
+					"ID": "wrld_0d91ae7e-6ede-476e-9793-a3d67764a1de",
+					"Name": "【謎解きワールド】Give Us Treatǃ",
+					"RecommendedCapacity": 16,
+					"Capacity": 32,
+					"Description": "トリックオアトリート！⁄難易度˸少し難しい⁄想定時間˸30min⁄ギミック˸ローカル⁄＃VRC_GUTreat⁄11․12更新˸一部謎を調整し‚ヒントを追加しました。",
+					"Platform": {
+						"PC": true,
+						"Android": true,
+						"iOS": true
+					}
+				}
+			]
+		},
+		{
 			"Category": "2026/10",
 			"Worlds": [
 				{

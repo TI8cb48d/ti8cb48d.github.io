@@ -1779,6 +1779,18 @@
 						"Android": true,
 						"iOS": true
 					}
+				},
+				{
+					"ID": "wrld_0d91ae7e-6ede-476e-9793-a3d67764a1de",
+					"Name": "【謎解きワールド】Give Us Treatǃ",
+					"RecommendedCapacity": 16,
+					"Capacity": 32,
+					"Description": "トリックオアトリート！⁄難易度˸少し難しい⁄想定時間˸30min⁄ギミック˸ローカル⁄＃VRC_GUTreat⁄11․12更新˸一部謎を調整し‚ヒントを追加しました。",
+					"Platform": {
+						"PC": true,
+						"Android": true,
+						"iOS": true
+					}
 				}
 			]
 		},
@@ -1891,6 +1903,22 @@
 					"Platform": {
 						"PC": true,
 						"Android": false
+					}
+				}
+			]
+		},
+		{
+			"Category": "kaRu00",
+			"Worlds": [
+				{
+					"ID": "wrld_ed6b2820-6eaf-4e04-9840-bb794fad0fdc",
+					"Name": "謎解きワールド 彼は誰？",
+					"RecommendedCapacity": 16,
+					"Capacity": 32,
+					"Description": "難易度˸普通 クリア時間˸40min～",
+					"Platform": {
+						"PC": true,
+						"Android": true
 					}
 				}
 			]
@@ -3103,6 +3131,22 @@
 					"RecommendedCapacity": 16,
 					"Capacity": 32,
 					"Description": "［jp Only］ 【難易度】そこそこ~しっかり 【回答ギミック】ローカル",
+					"Platform": {
+						"PC": true,
+						"Android": false
+					}
+				}
+			]
+		},
+		{
+			"Category": "しもじかけ",
+			"Worlds": [
+				{
+					"ID": "wrld_53ccfbea-b028-4906-85f6-622679592f72",
+					"Name": "謎解き_符号化謎",
+					"RecommendedCapacity": 16,
+					"Capacity": 20,
+					"Description": "ひらがなを失った入力欄。残された符号で解答せよ。⁄全問題ヒントあり⁄想定プレイ時間˸40～120分 ⁄難易度˸ふつう⁄BGM˸「GHOST_02․LIFE of VIRTUAL」ハサキトオル様（＠27hasaki）",
 					"Platform": {
 						"PC": true,
 						"Android": false
@@ -4388,6 +4432,17 @@
 						"PC": true,
 						"Android": false
 					}
+				},
+				{
+					"ID": "wrld_f2e4b1b4-809d-4643-8b9a-4b9d1f6cca66",
+					"Name": "謎解きワールド「Untitled Puzzle 7」",
+					"RecommendedCapacity": 4,
+					"Capacity": 4,
+					"Description": "謎解きワールド「Untitled Puzzle 7」。英語で解答入力してください。＃VRC_UntitledPuzzle7",
+					"Platform": {
+						"PC": true,
+						"Android": false
+					}
 				}
 			]
 		},
@@ -4750,6 +4805,17 @@
 						"PC": true,
 						"Android": true
 					}
+				},
+				{
+					"ID": "wrld_16e82c05-030b-4851-b6ff-098f9e6ee175",
+					"Name": "YUARIKA PORTAL WORLD【謎解き・パズル】",
+					"RecommendedCapacity": 16,
+					"Capacity": 32,
+					"Description": "ユアリカ制作の謎解き・パズルワールドへつながるポータルワールドです。30以上のワールド＋？？？？を検索できます。2022~2026 This is a portal world that connects to the mystery-solving and puzzle worlds created by Yuarika․ You can search for over 30 worlds․＃VRC_Yuarika",
+					"Platform": {
+						"PC": true,
+						"Android": true
+					}
 				}
 			]
 		},
@@ -4982,6 +5048,17 @@
 					"RecommendedCapacity": 16,
 					"Capacity": 32,
 					"Description": "想定時間：10秒～2時間 推奨人数：特になし VR⁄デスクトップ問わず Quest対応",
+					"Platform": {
+						"PC": true,
+						"Android": true
+					}
+				},
+				{
+					"ID": "wrld_bba40bf3-e24b-4788-ac9f-eb46b874246d",
+					"Name": "VANITAS",
+					"RecommendedCapacity": 16,
+					"Capacity": 32,
+					"Description": "謎を解かずしてchillはなし、謎ワの締めにどうぞ VR⁄デスクトップ問わず 時間制限有 想定クリア時間：1時間 想定滞在時間：気のすむまで",
 					"Platform": {
 						"PC": true,
 						"Android": true

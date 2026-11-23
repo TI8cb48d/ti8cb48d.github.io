@@ -6,6 +6,74 @@
 			"Category": "2026/11",
 			"Worlds": [
 				{
+					"ID": "wrld_ea7b3c1a-d885-488d-ac5c-43ce15ccdba1",
+					"Name": "私はデバッグ中の謎ワをパブリックでアップロードしました",
+					"RecommendedCapacity": 16,
+					"Capacity": 16,
+					"Description": "謎ワ制作者が、うっかりデバッグ中の謎ワをパブリック化してしまったようです。 未完成の謎ワを攻略して作者を怖がらせましょう！ プレイ推奨人数˸1～2人 動作˸ローカル プレイ想定時間˸～30分 ＃VRC_MistakeNazo",
+					"Platform": {
+						"PC": true,
+						"Android": true
+					}
+				},
+				{
+					"ID": "wrld_4e73a1b8-1a41-4dd9-93ff-716a69ac7beb",
+					"Name": "謎解きワールド『8 Islands』",
+					"RecommendedCapacity": 16,
+					"Capacity": 32,
+					"Description": "島を飛び回り、全ての島を光らせましょう。光る島と安全な島の法則を推理してください！動作：ローカル＃VRC_8_Islands",
+					"Platform": {
+						"PC": true,
+						"Android": true
+					}
+				},
+				{
+					"ID": "wrld_0b22f3c7-e6f4-4449-afda-fc887e816e95",
+					"Name": "謎解きワールド『律されし忘却の摩天楼』",
+					"RecommendedCapacity": 16,
+					"Capacity": 32,
+					"Description": "謎のギャルにより、摩天楼に封印されてしまったあなた。盤面上の全ての謎を解き明かし、脱出することはできるのか？ ⁄ 難易度：ふつう ⁄ 想定クリア時間：90～120分 ⁄ 動作：ローカル ⁄ ＃VRC_Oblivious_Skyscraper",
+					"Platform": {
+						"PC": true,
+						"Android": true,
+						"iOS": true
+					}
+				},
+				{
+					"ID": "wrld_0197dd9a-fa2d-421d-961d-4691df137a98",
+					"Name": "謎解きパズル「3d maze」",
+					"RecommendedCapacity": 16,
+					"Capacity": 32,
+					"Description": "riddle maze․ no need language․ 謎解き迷路です。言語は必要ありません。所要時間：40分～数時間 ＃VRC_3dmaze",
+					"Platform": {
+						"PC": true,
+						"Android": true,
+						"iOS": true
+					}
+				},
+				{
+					"ID": "wrld_80159cf9-5a6f-4b64-b2fc-a7e72bbf69ab",
+					"Name": "謎解きワールド KALEIDOSCOPE",
+					"RecommendedCapacity": 16,
+					"Capacity": 32,
+					"Description": "日本語話者向けの謎解きワールドです ⁄ 推定クリア時間 1時間～",
+					"Platform": {
+						"PC": true,
+						"Android": true
+					}
+				},
+				{
+					"ID": "wrld_5afdf4ad-de10-4c4e-96aa-d9b6e9ac8466",
+					"Name": "そして一人だけになった - Ten Little QvPens",
+					"RecommendedCapacity": 10,
+					"Capacity": 10,
+					"Description": "あの日何が起こった？",
+					"Platform": {
+						"PC": true,
+						"Android": false
+					}
+				},
+				{
 					"ID": "wrld_16e82c05-030b-4851-b6ff-098f9e6ee175",
 					"Name": "YUARIKA PORTAL WORLD【謎解き・パズル】",
 					"RecommendedCapacity": 16,
@@ -707,6 +775,17 @@
 					"RecommendedCapacity": 5,
 					"Capacity": 10,
 					"Description": "閉鎖予定の研究施設「次世代生命科学研究所」に関する奇妙な噂がネット上で拡散していた。 深夜に搬出される大型コンテナ。行方不明になった研究員。工事中のはずなのに稼働している設備。だが、施設側は一切の取材を拒否。 好奇心に背中を押されて、記者であるあなたは閉鎖当日、工事関係者に紛れて研究施設へと忍び込んだ。 進行に困ったら掲示物を見てください。こちらは架空の研究所であり、実在する企業・団体とは関係ありません。 クリア想定時間：30~ 推奨人数1~5",
+					"Platform": {
+						"PC": true,
+						"Android": false
+					}
+				},
+				{
+					"ID": "wrld_bade5a12-7512-4d6a-afdc-fa39c764efa3",
+					"Name": "初めて作成した謎解き全7問",
+					"RecommendedCapacity": 16,
+					"Capacity": 32,
+					"Description": "初めて作成した謎解き全7問 1枚絵の謎解きが全7問あります 知識、検索前提の問題もあります（ﾕﾙｼﾃ 謎解き内の絵を一部AIに描かせています 2026⁄08⁄12 ６問目を分かりやすく修正しました",
 					"Platform": {
 						"PC": true,
 						"Android": false

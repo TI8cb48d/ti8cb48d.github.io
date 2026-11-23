@@ -4816,6 +4816,17 @@
 						"PC": true,
 						"Android": true
 					}
+				},
+								{
+					"ID": "wrld_faf4c197-c0ea-409b-8d66-4ccbe686d1f5",
+					"Name": "謎解きワールド『難攻不落』＃VRC_Furaku",
+					"RecommendedCapacity": 16,
+					"Capacity": 16,
+					"Description": "【オリジナル版は現在、削除されています。このワールドの公開に関してオリジナル版の作者が関与しています】日本人向けの謎解きワールドです。タブレットを正しく配置してください。目安時間：20分～ 動作：ローカル＃VRC_Furaku クレジット 【VRC向け】iwaSync3 メディアプレイヤー by Hoshino Labs․ https˸⁄⁄booth․pm⁄ja⁄items⁄2666275",
+					"Platform": {
+						"PC": true,
+						"Android": true
+					}
 				}
 			]
 		},

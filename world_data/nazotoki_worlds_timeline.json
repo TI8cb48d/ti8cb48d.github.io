@@ -3,6 +3,67 @@
 	"ShowPrivateWorld": false,
 	"Categorys": [
 		{
+			"Category": "2026/12",
+			"Worlds": [
+				{
+					"ID": "wrld_0b52789f-96c1-4ab8-8ae7-9f8daabd8e4d",
+					"Name": "【謎解きワールド】portable 2nd",
+					"RecommendedCapacity": 16,
+					"Capacity": 32,
+					"Description": "【謎解きワールド】portable 2ndです。 動作ローカル、想定プレイ時間60-120分、ヒントやEXもあり。 portable（無印）の続編ですが、無印を遊んだことがなくても楽しめます。",
+					"Platform": {
+						"PC": true,
+						"Android": true,
+						"iOS": true
+					}
+				},
+				{
+					"ID": "wrld_3a9dc09f-8808-4831-bfd7-25bfb342b2ec",
+					"Name": "謎解き 「UN4LD」",
+					"RecommendedCapacity": 16,
+					"Capacity": 32,
+					"Description": "ようこそUN4LDへ。謎解きをしましょう。 想定クリア時間：30分程度 動作はすべてローカルです。",
+					"Platform": {
+						"PC": true,
+						"Android": false
+					}
+				},
+				{
+					"ID": "wrld_aebb1bc8-dc91-4228-855a-4b77c5455f85",
+					"Name": "脱出ゲーム「殺人アクアリウムからの脱出」",
+					"RecommendedCapacity": 6,
+					"Capacity": 6,
+					"Description": "魚の餌にされる前に脱出せよ！ ⁄⁄ 動作˸グローバル ⁄⁄ プレイ人数˸1~6 ⁄⁄ 想定プレイ時間˸30-120分 ＃VRC_殺人アクアリウム",
+					"Platform": {
+						"PC": true,
+						"Android": true
+					}
+				},
+				{
+					"ID": "wrld_cf987380-2b5d-4254-8066-134e1cfee8e0",
+					"Name": "無人島からの脱出",
+					"RecommendedCapacity": 5,
+					"Capacity": 10,
+					"Description": "海釣りをしていたあなたは、嵐に巻き込まれて気を失ってしまった。 目覚めると見知らぬ島に漂着していたあなたは、ここから脱出することを決めた。 脱出条件：通信装置で助けを呼ぶ。 前作の「次世代生命科学研究所からの脱出」の続きです。なお前作をプレイしてなくても進行に問題ありませんし、前作のネタバレボタンもあります。 想定クリア時間：30m~",
+					"Platform": {
+						"PC": true,
+						"Android": false
+					}
+				},
+				{
+					"ID": "wrld_678c570d-e1da-4a40-96d9-3fd90323df1f",
+					"Name": "謎解きワールド「レストラン・ミステリア」",
+					"RecommendedCapacity": 8,
+					"Capacity": 16,
+					"Description": "［JP Only］ ようこそ、謎と料理を楽しむレストランへ。 この店のルールはひとつ。謎を解いたら、答えの料理を残さず食べること！ 謎を解きたいあなたと、おいしい料理が食べたいウサリィ。 ふたりで力を合わせて、最後の一皿までたどり着けるでしょうか？ プレイ人数：1人～ ワールド動作：グローバル 想定プレイ時間：20分～100分 ＃レストランミステリア",
+					"Platform": {
+						"PC": true,
+						"Android": true
+					}
+				}
+			]
+		},
+		{
 			"Category": "2026/11",
 			"Worlds": [
 				{
@@ -22,6 +83,17 @@
 					"RecommendedCapacity": 16,
 					"Capacity": 32,
 					"Description": "島を飛び回り、全ての島を光らせましょう。光る島と安全な島の法則を推理してください！動作：ローカル＃VRC_8_Islands",
+					"Platform": {
+						"PC": true,
+						"Android": true
+					}
+				},
+				{
+					"ID": "wrld_30f64d77-0d17-4963-9612-f779fde59724",
+					"Name": "あにまるなぞとき",
+					"RecommendedCapacity": 8,
+					"Capacity": 16,
+					"Description": "ちょっとかわいい謎解きをめざして｜想定時間：60分程度｜おまけ謎あります",
 					"Platform": {
 						"PC": true,
 						"Android": true
@@ -349,6 +421,17 @@
 		{
 			"Category": "2026/09",
 			"Worlds": [
+				{
+					"ID": "wrld_8bb0c0d8-5cc6-4050-9fc6-420caf14f154",
+					"Name": "Entrust（X）",
+					"RecommendedCapacity": 16,
+					"Capacity": 64,
+					"Description": "このワールド内で撮った写真を「＃EntrustX」をつけてXに投稿すると、その写真が後日ワールド内の撮影場所に現れる謎解きワールドです。いつもの記念写真が、誰かの謎を解くための手掛かりになります。 本作品は IVRC2026 メタバース部門 最優秀賞を受賞しました。",
+					"Platform": {
+						"PC": true,
+						"Android": false
+					}
+				},
 				{
 					"ID": "wrld_e33a3a5f-8971-4b24-bbf0-603e334c3971",
 					"Name": "お笑いオタクが作った謎ワ",

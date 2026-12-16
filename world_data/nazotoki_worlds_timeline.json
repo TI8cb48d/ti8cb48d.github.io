@@ -6,6 +6,73 @@
 			"Category": "2026/12",
 			"Worlds": [
 				{
+					"ID": "wrld_14d23c3d-81a5-4eee-be30-2619f1a4e2f4",
+					"Name": "謎解きワールド 星を縫う少女と最後の夜",
+					"RecommendedCapacity": 8,
+					"Capacity": 16,
+					"Description": "謎解きワールド 「星を縫う少女と最後の夜」 想定難易度「やさしい」、想定クリア時間「15~30分」 ヒントあり。",
+					"Platform": {
+						"PC": true,
+						"Android": true,
+						"iOS": true
+					}
+				},
+				{
+					"ID": "wrld_b8a36b37-f711-4e89-b90a-24419b0f22a0",
+					"Name": "［Riddle］Return Home",
+					"RecommendedCapacity": 6,
+					"Capacity": 12,
+					"Description": "研究室を舞台にしたストーリー仕立ての謎解きワールドです。5言語（日本語 ⁄ English ⁄ 简体中文 ⁄ 繁體中文 ⁄ 한국어）対応しています。推奨人数は1〜4人ですが、5人以上でもプレイできます。ゲームの進行は参加者全員に同期されます。プレイ時間の目安は1․5〜2時間で、一部の場面には時間制限があります。PC・Quest対応です。 ＃VRC_ReturnHome ｜ A story-driven puzzle world set in a research lab․ In-game instructions are available in five languages․ We recommend 1-4 players‚ though groups of 5 or more can also play․ Progress is synced across all players․ A playthrough takes about 1․5-2 hours‚ and some sections are timed․ Available on PC and Quest․",
+					"Platform": {
+						"PC": true,
+						"Android": true
+					}
+				},
+				{
+					"ID": "wrld_2723de51-2e24-4b2a-9874-a79e843373ef",
+					"Name": "VRC謎解きワールド『1⁄4』",
+					"RecommendedCapacity": 16,
+					"Capacity": 32,
+					"Description": "7倍になって新登場。難易度˸簡単⁄推奨人数1~4人⁄想定クリア時間30分～90分⁄QVペン以外ローカル",
+					"Platform": {
+						"PC": true,
+						"Android": false
+					}
+				},
+				{
+					"ID": "wrld_91fb430e-213e-486c-87b2-f6d62fb1b959",
+					"Name": "サブタイトル謎解き",
+					"RecommendedCapacity": 16,
+					"Capacity": 32,
+					"Description": "アニメ・ドラマ・漫画などの「サブタイトル（各話タイトル）の法則」 をテーマにした難しめの検索・知識謎解きワールドです。全13問＋α",
+					"Platform": {
+						"PC": true,
+						"Android": false
+					}
+				},
+				{
+					"ID": "wrld_49318f9a-7c30-42f0-be73-765707f4d2ad",
+					"Name": "絵が微妙な謎解きワールド",
+					"RecommendedCapacity": 16,
+					"Capacity": 32,
+					"Description": "絵が微妙な謎解きワールド ＃VRC_微妙絵謎⁄想定プレイ時間˸~60分⁄謎解きに使われるイラストは文字や記号を除きすべて私が描きました！",
+					"Platform": {
+						"PC": true,
+						"Android": true
+					}
+				},
+				{
+					"ID": "wrld_12cc36f9-7e91-4c64-807b-2b5128a56df5",
+					"Name": "謎解きワールド「G」",
+					"RecommendedCapacity": 4,
+					"Capacity": 8,
+					"Description": "「JP⁄EN」謎解きワールド「Ｇ」、シリーズ「タイトルナシパズル」８作目。限定１時間。動きはローカルです。A general puzzle world with 1h time limit․ BGM˸ Infinite Mirror by LITE ＃VRC_UntitledPuzzle8",
+					"Platform": {
+						"PC": true,
+						"Android": false
+					}
+				},
+				{
 					"ID": "wrld_0b52789f-96c1-4ab8-8ae7-9f8daabd8e4d",
 					"Name": "【謎解きワールド】portable 2nd",
 					"RecommendedCapacity": 16,
@@ -67,6 +134,18 @@
 			"Category": "2026/11",
 			"Worlds": [
 				{
+					"ID": "wrld_42ada0f5-54eb-411d-96ef-f377165b6c6e",
+					"Name": "謎解きワールド「RESULT」",
+					"RecommendedCapacity": 16,
+					"Capacity": 16,
+					"Description": "表示される結果から推測せよ。想定難易度：７、ヒント有無：なし、ワールド動作：ローカル、想定クリア時間：60分以上、＃VRC_RESULT",
+					"Platform": {
+						"PC": true,
+						"Android": true,
+						"iOS": true
+					}
+				},
+				{
 					"ID": "wrld_ea7b3c1a-d885-488d-ac5c-43ce15ccdba1",
 					"Name": "私はデバッグ中の謎ワをパブリックでアップロードしました",
 					"RecommendedCapacity": 16,
@@ -97,6 +176,17 @@
 					"Platform": {
 						"PC": true,
 						"Android": true
+					}
+				},
+				{
+					"ID": "wrld_70589025-4e14-4447-930f-91adfee1bce5",
+					"Name": "暗号解読『信頼』",
+					"RecommendedCapacity": 1,
+					"Capacity": 8,
+					"Description": "私はアナタを信頼しています",
+					"Platform": {
+						"PC": true,
+						"Android": false
 					}
 				},
 				{

@@ -1151,10 +1151,10 @@
 				},
 				{
 					"ID": "wrld_95d19cb5-3149-4306-8a19-e18583c36329",
-					"Name": "【α版】RIDDLES in 60 Seconds",
+					"Name": "RIDDLES in 60 Seconds",
 					"RecommendedCapacity": 8,
 					"Capacity": 32,
-					"Description": "新作謎解きワールドのテスト用ワールドです。みんなで謎を解こう！（一人でも可） タイトルは仮のものです。",
+					"Description": "5問解けばクリアの謎解きワールドです。ただし、制限時間は60秒。失敗しても大丈夫、何回でも挑戦できます。 注：たまに同期周りの不具合が発生し、正しい答えを入力しても正解にならないことがあります。別のプレイヤーが入力することで正解になるはずです。対策を検討中です。",
 					"Platform": {
 						"PC": true,
 						"Android": true
@@ -1225,6 +1225,21 @@
 						"Android": true,
 						"iOS": true
 					}
+				},
+				{
+					"ID": "wrld_933b3162-5422-4497-b2aa-b15b0169869b",
+					"Name": "謎解きワールド「ちがい⁄そうい」【右左どっち】",
+					"RecommendedCapacity": 4,
+					"Capacity": 16,
+					"Description": "似て非なるものなどをテーマにした謎解きワールドです。全9問（＋おまけ1問）。想定時間30-90分。",
+					"Platform": {
+						"PC": true,
+						"Android": false
+					},
+					"ReleaseStatus": "private",
+					"PermittedRoles": [
+						"Master"
+					]
 				}
 			]
 		},
@@ -1549,6 +1564,22 @@
 			]
 		},
 		{
+			"Category": "aousagi_0220",
+			"Worlds": [
+								{
+					"ID": "wrld_7a5aab51-1936-4907-8011-e2465844ca98",
+					"Name": "数字謎",
+					"RecommendedCapacity": 16,
+					"Capacity": 32,
+					"Description": "何かの数字を使う謎解きワールドです。 全7問あります。（EXはありません。） 一部、検索推奨の謎があります。 難易度：そこそこ 推奨時間： 30分～1時間",
+					"Platform": {
+						"PC": true,
+						"Android": true
+					}
+				}
+			]
+		},
+		{
 			"Category": "chak_chak127",
 			"Worlds": [
 				{
@@ -1666,6 +1697,17 @@
 					"RecommendedCapacity": 6,
 					"Capacity": 10,
 					"Description": "一枚謎を解いていく謎解きワールドです。 四方の扉のうち、答えだと思う方向に入ってください。 正誤は最後に発表されます。 リスポーンすると回答がリセットされます。 過去の問題を参照する場合はカメラを下方向に飛ばしてください。 どうか、悔いのないように。",
+					"Platform": {
+						"PC": true,
+						"Android": true
+					}
+				},
+				{
+					"ID": "wrld_6e84c05d-71a5-4ab1-afc7-3ebefa6b8c16",
+					"Name": "前へ進むだけの脱出ゲーム ~Just Forward‚ My Partner~",
+					"RecommendedCapacity": 1,
+					"Capacity": 1,
+					"Description": "目が覚めると、キミは見知らぬ部屋にいた。 机や椅子はおろか、窓もない殺風景で閉塞的な空間。 空虚な室内で目を惹くのは、前方にある扉と、宙に浮かんだ文字列だけ。 「おーい、おーい。生きてる？」 現れては消える文字列に導かれ、キミはただ前へと進む。",
 					"Platform": {
 						"PC": true,
 						"Android": true
@@ -1888,6 +1930,17 @@
 						"PC": true,
 						"Android": false
 					}
+				},
+				{
+					"ID": "wrld_70589025-4e14-4447-930f-91adfee1bce5",
+					"Name": "暗号解読『信頼』",
+					"RecommendedCapacity": 1,
+					"Capacity": 8,
+					"Description": "私はアナタを信頼しています",
+					"Platform": {
+						"PC": true,
+						"Android": false
+					}
 				}
 			]
 		},
@@ -2045,6 +2098,17 @@
 					"RecommendedCapacity": 8,
 					"Capacity": 16,
 					"Description": "ちゃんと楽しめる謎解きをめざして｜想定時間：60分程度｜おまけ謎あります",
+					"Platform": {
+						"PC": true,
+						"Android": true
+					}
+				},
+				{
+					"ID": "wrld_30f64d77-0d17-4963-9612-f779fde59724",
+					"Name": "あにまるなぞとき",
+					"RecommendedCapacity": 8,
+					"Capacity": 16,
+					"Description": "ちょっとかわいい謎解きをめざして｜想定時間：60分程度｜おまけ謎あります",
 					"Platform": {
 						"PC": true,
 						"Android": true
@@ -2584,6 +2648,18 @@
 						"Android": true,
 						"iOS": true
 					}
+				},
+				{
+					"ID": "wrld_42ada0f5-54eb-411d-96ef-f377165b6c6e",
+					"Name": "謎解きワールド「RESULT」",
+					"RecommendedCapacity": 16,
+					"Capacity": 16,
+					"Description": "表示される結果から推測せよ。想定難易度：７、ヒント有無：なし、ワールド動作：ローカル、想定クリア時間：60分以上、＃VRC_RESULT",
+					"Platform": {
+						"PC": true,
+						"Android": true,
+						"iOS": true
+					}
 				}
 			]
 		},
@@ -2789,6 +2865,22 @@
 			]
 		},
 		{
+			"Category": "worey",
+			"Worlds": [
+				{
+					"ID": "wrld_ea7b3c1a-d885-488d-ac5c-43ce15ccdba1",
+					"Name": "私はデバッグ中の謎ワをパブリックでアップロードしました",
+					"RecommendedCapacity": 16,
+					"Capacity": 16,
+					"Description": "謎ワ制作者が、うっかりデバッグ中の謎ワをパブリック化してしまったようです。 未完成の謎ワを攻略して作者を怖がらせましょう！ プレイ推奨人数˸1～2人 動作˸ローカル プレイ想定時間˸～30分 ＃VRC_MistakeNazo",
+					"Platform": {
+						"PC": true,
+						"Android": true
+					}
+				}
+			]
+		},
+		{
 			"Category": "yum34649",
 			"Worlds": [
 				{
@@ -2865,6 +2957,39 @@
 					"Platform": {
 						"PC": true,
 						"Android": true
+					}
+				},
+				{
+					"ID": "wrld_99939687-ab7d-448c-b42b-51ff2862b5d9",
+					"Name": "脱出ゲーム「無実の罪からの脱出」",
+					"RecommendedCapacity": 16,
+					"Capacity": 32,
+					"Description": "冤罪で投獄されたあなた。刑が執行されるまでに『無実の罪』から脱出できるのか？ ⁄ 制限時間60分 ⁄ グローバル動作 ⁄ 途中参加不可",
+					"Platform": {
+						"PC": true,
+						"Android": true
+					}
+				},
+				{
+					"ID": "wrld_c9b1166e-7b15-4400-b23f-c76cff2ba336",
+					"Name": "脱出ゲーム「人生逆転クルーズからの脱出」",
+					"RecommendedCapacity": 4,
+					"Capacity": 8,
+					"Description": "あなたは、余興「人生逆転クルーズ」をクリアし、残りの人生を遊んで過ごすことができるのか！？⁄ 制限時間60分 ⁄ グローバル動作 ⁄ 途中参加不可 ＃VRC_人生逆転",
+					"Platform": {
+						"PC": true,
+						"Android": false
+					}
+				},
+				{
+					"ID": "wrld_186a8d18-9888-4c8a-af97-f4fdf4c1a283",
+					"Name": "脱出ゲーム「Platform Revival」",
+					"RecommendedCapacity": 4,
+					"Capacity": 8,
+					"Description": "再利用されたデスゲームを生き残れ。⁄ 制限時間60分 ⁄ グローバル動作 ⁄ 途中参加不可 ＃VRC_Platform2",
+					"Platform": {
+						"PC": true,
+						"Android": false
 					}
 				}
 			]
@@ -3375,6 +3500,17 @@
 						"PC": true,
 						"Android": false
 					}
+				},
+				{
+					"ID": "wrld_fc28a1d2-1159-42a3-9012-37dffddb5891",
+					"Name": "謎解きワールド「Assort」",
+					"RecommendedCapacity": 8,
+					"Capacity": 12,
+					"Description": "［JP Only］5つの部屋、5つの謎解き。それぞれ異なる謎が待ち受ける部屋から脱出しよう！あなたは何分で脱出できる？ プレイ人数：1人（見学可能） 想定プレイ時間：5分～×5部屋 【タイムアタック企画開催中！】記録ボードの写真を ＃VRCNazoAssort をつけてXに投稿、または ＠takespeon_VRC へDMで送信！募集締切：2026年10月29日18˸00。詳細はワールド内の案内をご覧ください。",
+					"Platform": {
+						"PC": true,
+						"Android": true
+					}
 				}
 			]
 		},
@@ -3688,6 +3824,29 @@
 					"Platform": {
 						"PC": true,
 						"Android": true
+					}
+				},
+				{
+					"ID": "wrld_6475d673-6522-4c93-9f2f-1dfe66d5d7b1",
+					"Name": "【謎解きワールド】portable",
+					"RecommendedCapacity": 16,
+					"Capacity": 32,
+					"Description": "【謎解きワールド】portableです。謎解き中級者向けです。クリアまで大体60～90分くらい。ヒントやEXもあります。",
+					"Platform": {
+						"PC": true,
+						"Android": true
+					}
+				},
+				{
+					"ID": "wrld_0b52789f-96c1-4ab8-8ae7-9f8daabd8e4d",
+					"Name": "【謎解きワールド】portable 2nd",
+					"RecommendedCapacity": 16,
+					"Capacity": 32,
+					"Description": "【謎解きワールド】portable 2ndです。 動作ローカル、想定プレイ時間60-120分、ヒントやEXもあり。 portable（無印）の続編ですが、無印を遊んだことがなくても楽しめます。",
+					"Platform": {
+						"PC": true,
+						"Android": true,
+						"iOS": true
 					}
 				}
 			]
@@ -4439,6 +4598,22 @@
 					"RecommendedCapacity": 4,
 					"Capacity": 4,
 					"Description": "謎解きワールド「Untitled Puzzle 7」。英語で解答入力してください。＃VRC_UntitledPuzzle7",
+					"Platform": {
+						"PC": true,
+						"Android": false
+					}
+				}
+			]
+		},
+		{
+			"Category": "ポンタponta",
+			"Worlds": [
+								{
+					"ID": "wrld_2be3830f-90cc-4687-9696-b3f34f339b60",
+					"Name": "次世代生命科学研究所からの脱出",
+					"RecommendedCapacity": 5,
+					"Capacity": 10,
+					"Description": "閉鎖予定の研究施設「次世代生命科学研究所」に関する奇妙な噂がネット上で拡散していた。 深夜に搬出される大型コンテナ。行方不明になった研究員。工事中のはずなのに稼働している設備。だが、施設側は一切の取材を拒否。 好奇心に背中を押されて、記者であるあなたは閉鎖当日、工事関係者に紛れて研究施設へと忍び込んだ。 進行に困ったら掲示物を見てください。こちらは架空の研究所であり、実在する企業・団体とは関係ありません。 クリア想定時間：30~ 推奨人数1~5",
 					"Platform": {
 						"PC": true,
 						"Android": false

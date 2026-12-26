@@ -6,6 +6,52 @@
 			"Category": "2026/12",
 			"Worlds": [
 				{
+					"ID": "wrld_d77dc5a1-b011-48f1-abd6-ebc2fb01aea6",
+					"Name": "みんなも作ろう！謎づくり",
+					"RecommendedCapacity": 16,
+					"Capacity": 32,
+					"Description": "作者が謎を作るときの考えを追体験しながら謎を解く謎解きワールド。謎解き初心者でも出来る難易度になっています。 想定時間˸15分 難易度˸やさしめ",
+					"Platform": {
+						"PC": true,
+						"Android": true,
+						"iOS": true
+					}
+				},
+				{
+					"ID": "wrld_c1c281a4-90b3-4955-bc17-027bf80b48f1",
+					"Name": "Mini Riddle 1 「Music」",
+					"RecommendedCapacity": 16,
+					"Capacity": 32,
+					"Description": "1問だけのルール推測謎解き「Mini Riddle」シリーズ1作目です。1とありますが続編が出るかは未定ですね․․․ Difficluty˸5 動作˸ペン以外ローカル v1․2˸まぐれクリアが想定より多く出てしまったため一部挙動変更。。すまぬ。。",
+					"Platform": {
+						"PC": true,
+						"Android": true
+					}
+				},
+				{
+					"ID": "wrld_7a97c86f-9ae9-4388-837f-8da55cab7d1b",
+					"Name": "謎解きワールド「春夏秋冬」",
+					"RecommendedCapacity": 1,
+					"Capacity": 16,
+					"Description": "春夏秋冬で計4問、いい感じに見出してください。難易度˸ きっと理不尽",
+					"Platform": {
+						"PC": true,
+						"Android": true,
+						"iOS": true
+					}
+				},
+				{
+					"ID": "wrld_388f2d95-f3fb-4347-99e0-2caab26931d2",
+					"Name": "雪降る幽霊展望台 ～The Snowy Haunted Observatory～",
+					"RecommendedCapacity": 16,
+					"Capacity": 32,
+					"Description": "物の記憶を読み取る能力を持ったあなた。幽霊（？）の声に導かれて展望台で起こった事件の謎を解き明かしましょう。 動作はローカル、グローバル切り替え可能です。ホラー要素なし。Guided by the voice of a mysterious spirit or perhaps something else‚ explore the observatory and uncover its secrets․ Available in 5 languages․【日本語 ⁄ English ⁄ 简体中文 ⁄ 繁體中文 ⁄ 한국어】＃VRC_SnowGhost",
+					"Platform": {
+						"PC": true,
+						"Android": true
+					}
+				},
+				{
 					"ID": "wrld_14d23c3d-81a5-4eee-be30-2619f1a4e2f4",
 					"Name": "謎解きワールド 星を縫う少女と最後の夜",
 					"RecommendedCapacity": 8,
@@ -15,6 +61,17 @@
 						"PC": true,
 						"Android": true,
 						"iOS": true
+					}
+				},
+				{
+					"ID": "wrld_003dc2b0-0851-4716-927e-6671138da35e",
+					"Name": "謎解きワールド 「頭脳プレイ！謎解きと化した先輩！」",
+					"RecommendedCapacity": 19,
+					"Capacity": 19,
+					"Description": "難易度：普通 プレイ時間：1時間くらい 例のアレを知らないと、どんなに賢くても解けません！ 「まずうちさぁ、謎ワあんだけど解いてかない？」",
+					"Platform": {
+						"PC": true,
+						"Android": true
 					}
 				},
 				{
@@ -1443,6 +1500,17 @@
 					}
 				},
 				{
+					"ID": "wrld_f4962e40-7cc6-4086-a6c1-88c21019f242",
+					"Name": "続たらい回しクロスワード（詳しくはサムネイルに）",
+					"RecommendedCapacity": 16,
+					"Capacity": 32,
+					"Description": "詳しくはタイトルに ＃TaraiCross2",
+					"Platform": {
+						"PC": true,
+						"Android": true
+					}
+				},
+				{
 					"ID": "wrld_6f1a2ed1-da9b-44f7-baed-bd2d11642e16",
 					"Name": "３の倍数と３のつく数で奈落に落ちる階段",
 					"RecommendedCapacity": 16,
@@ -1704,6 +1772,17 @@
 					"Platform": {
 						"PC": true,
 						"Android": true
+					}
+				},
+				{
+					"ID": "wrld_5c4b51cb-ccbe-43f8-912a-7e6b057a07ec",
+					"Name": "たらい回しクロスワード（詳しくはサムネイルに）",
+					"RecommendedCapacity": 16,
+					"Capacity": 32,
+					"Description": "詳しくはタイトルに ＃VRC_TaraiCross",
+					"Platform": {
+						"PC": true,
+						"Android": false
 					}
 				},
 				{

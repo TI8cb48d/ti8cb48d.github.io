@@ -191,6 +191,17 @@
 						"PC": true,
 						"Android": true
 					}
+				},
+				{
+					"ID": "wrld_c1c281a4-90b3-4955-bc17-027bf80b48f1",
+					"Name": "Mini Riddle 1 「Music」",
+					"RecommendedCapacity": 16,
+					"Capacity": 32,
+					"Description": "1問だけのルール推測謎解き「Mini Riddle」シリーズ1作目です。1とありますが続編が出るかは未定ですね․․․ Difficluty˸5 動作˸ペン以外ローカル v1․2˸まぐれクリアが想定より多く出てしまったため一部挙動変更。。すまぬ。。",
+					"Platform": {
+						"PC": true,
+						"Android": true
+					}
 				}
 			]
 		},
@@ -2361,6 +2372,17 @@
 						"PC": true,
 						"Android": false
 					}
+				},
+				{
+					"ID": "wrld_aebb1bc8-dc91-4228-855a-4b77c5455f85",
+					"Name": "脱出ゲーム「殺人アクアリウムからの脱出」",
+					"RecommendedCapacity": 6,
+					"Capacity": 6,
+					"Description": "魚の餌にされる前に脱出せよ！ ⁄⁄ 動作˸グローバル ⁄⁄ プレイ人数˸1~6 ⁄⁄ 想定プレイ時間˸30-120分 ＃VRC_殺人アクアリウム",
+					"Platform": {
+						"PC": true,
+						"Android": true
+					}
 				}
 			]
 		},
@@ -2726,6 +2748,17 @@
 						"PC": true,
 						"Android": false
 					}
+				},
+				{
+					"ID": "wrld_3a9dc09f-8808-4831-bfd7-25bfb342b2ec",
+					"Name": "謎解き 「UN4LD」",
+					"RecommendedCapacity": 16,
+					"Capacity": 32,
+					"Description": "ようこそUN4LDへ。謎解きをしましょう。 想定クリア時間：30分程度 動作はすべてローカルです。",
+					"Platform": {
+						"PC": true,
+						"Android": false
+					}
 				}
 			]
 		},
@@ -2857,6 +2890,17 @@
 					"RecommendedCapacity": 16,
 					"Capacity": 32,
 					"Description": "日本語話者向けの謎解きワールドです⁄推定クリア時間 ヒントをしっかり使って1時間～",
+					"Platform": {
+						"PC": true,
+						"Android": true
+					}
+				},
+				{
+					"ID": "wrld_80159cf9-5a6f-4b64-b2fc-a7e72bbf69ab",
+					"Name": "謎解きワールド KALEIDOSCOPE",
+					"RecommendedCapacity": 16,
+					"Capacity": 32,
+					"Description": "日本語話者向けの謎解きワールドです ⁄ 推定クリア時間 1時間～",
 					"Platform": {
 						"PC": true,
 						"Android": true
@@ -3179,6 +3223,29 @@
 						"PC": true,
 						"Android": true
 					}
+				},
+				{
+					"ID": "wrld_9861e06f-bd73-4765-b4b7-9cd45a62658e",
+					"Name": "謎解きワールド 1006",
+					"RecommendedCapacity": 16,
+					"Capacity": 32,
+					"Description": "あなたを待っています ［難易度］ふつう～むずかしい ［問題数］10＋ ［所要時間］ 30分～ ＃VRC_Tensix",
+					"Platform": {
+						"PC": true,
+						"Android": true
+					}
+				},
+				{
+					"ID": "wrld_1d8f1abf-5573-4a98-900f-21f0be89370e",
+					"Name": "（FLAGS）",
+					"RecommendedCapacity": 16,
+					"Capacity": 32,
+					"Description": "（flags and arrows）",
+					"Platform": {
+						"PC": true,
+						"Android": true
+					},
+					"ReleaseStatus": "private"
 				}
 			]
 		},
@@ -4465,6 +4532,17 @@
 						"PC": true,
 						"Android": false
 					}
+				},
+				{
+					"ID": "wrld_003dc2b0-0851-4716-927e-6671138da35e",
+					"Name": "謎解きワールド 「頭脳プレイ！謎解きと化した先輩！」",
+					"RecommendedCapacity": 19,
+					"Capacity": 19,
+					"Description": "難易度：普通 プレイ時間：1時間くらい 例のアレを知らないと、どんなに賢くても解けません！ 「まずうちさぁ、謎ワあんだけど解いてかない？」",
+					"Platform": {
+						"PC": true,
+						"Android": true
+					}
 				}
 			]
 		},
@@ -5002,6 +5080,17 @@
 						"PC": true,
 						"Android": true
 					}
+				},
+				{
+					"ID": "wrld_4e73a1b8-1a41-4dd9-93ff-716a69ac7beb",
+					"Name": "謎解きワールド『8 Islands』",
+					"RecommendedCapacity": 16,
+					"Capacity": 32,
+					"Description": "島を飛び回り、全ての島を光らせましょう。光る島と安全な島の法則を推理してください！動作：ローカル＃VRC_8_Islands",
+					"Platform": {
+						"PC": true,
+						"Android": true
+					}
 				}
 			]
 		},
@@ -5163,6 +5252,18 @@
 					"RecommendedCapacity": 16,
 					"Capacity": 32,
 					"Description": "日本語・英語対応の謎解きワールド。想定プレイ時間約約2時間。難易度は中級者〜を想定しています。3人以上の多人数推奨。 Language˸ JP ⁄ EN - Cooperative Riddle World - Difficulty˸ Intermediate to Advanced - Estimated playtime˸ about 2~3 hours - Best played with a groupǃ",
+					"Platform": {
+						"PC": true,
+						"Android": true,
+						"iOS": true
+					}
+				},
+				{
+					"ID": "wrld_d77dc5a1-b011-48f1-abd6-ebc2fb01aea6",
+					"Name": "みんなも作ろう！謎づくり",
+					"RecommendedCapacity": 16,
+					"Capacity": 32,
+					"Description": "作者が謎を作るときの考えを追体験しながら謎を解く謎解きワールド。謎解き初心者でも出来る難易度になっています。 想定時間˸15分 難易度˸やさしめ",
 					"Platform": {
 						"PC": true,
 						"Android": true,
